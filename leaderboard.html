@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/leaderboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title">Leaderboard</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner">
+          <div class="leaderboard-header reveal">
+            <h1>Leaderboard</h1>
+            <p>Top performers this month</p>
+          </div>
+
+          <div class="podium reveal">
+            <div class="podium-place podium-place-2">
+              <img src="assets/avatars/user2.jpg" alt="Sam" class="podium-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 72%22%3E%3Crect fill=%22%236B778C%22 width=%2272%22 height=%2272%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22%3E2%3C/text%3E%3C/svg%3E'">
+              <span class="podium-name">Sam Wilson</span>
+              <span class="podium-score">2,840 pts</span>
+              <div class="podium-bar">2</div>
+            </div>
+            <div class="podium-place podium-place-1">
+              <img src="assets/avatars/user1.jpg" alt="Jordan" class="podium-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 72%22%3E%3Crect fill=%22%237A93E6%22 width=%2272%22 height=%2272%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22%3E1%3C/text%3E%3C/svg%3E'">
+              <span class="podium-name">Jordan Lee</span>
+              <span class="podium-score">3,120 pts</span>
+              <div class="podium-bar">1</div>
+            </div>
+            <div class="podium-place podium-place-3">
+              <img src="assets/avatars/user3.jpg" alt="Riley" class="podium-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 72%22%3E%3Crect fill=%22%235A73C4%22 width=%2272%22 height=%2272%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2224%22%3E3%3C/text%3E%3C/svg%3E'">
+              <span class="podium-name">Riley Kim</span>
+              <span class="podium-score">2,650 pts</span>
+              <div class="podium-bar">3</div>
+            </div>
+          </div>
+
+          <div class="leaderboard-list stagger-children">
+            <div class="leaderboard-item you reveal">
+              <span class="leaderboard-rank">7</span>
+              <img src="assets/avatars/user.jpg" alt="You" class="leaderboard-item-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 44 44%22%3E%3Crect fill=%22%237A93E6%22 width=%2244%22 height=%2244%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22%3EU%3C/text%3E%3C/svg%3E'">
+              <div class="leaderboard-item-info">
+                <span class="leaderboard-item-name">You</span>
+                <span class="leaderboard-item-detail">Alex Chen</span>
+              </div>
+              <span class="leaderboard-item-score">2,180</span>
+            </div>
+            <div class="leaderboard-item reveal">
+              <span class="leaderboard-rank">4</span>
+              <img src="assets/avatars/user4.jpg" alt="Casey" class="leaderboard-item-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 44 44%22%3E%3Crect fill=%22%238993A4%22 width=%2244%22 height=%2244%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22%3E4%3C/text%3E%3C/svg%3E'">
+              <div class="leaderboard-item-info">
+                <span class="leaderboard-item-name">Casey Moore</span>
+                <span class="leaderboard-item-detail">2,720 pts</span>
+              </div>
+              <span class="leaderboard-item-score">2,720</span>
+            </div>
+            <div class="leaderboard-item reveal">
+              <span class="leaderboard-rank">5</span>
+              <img src="assets/avatars/user5.jpg" alt="Taylor" class="leaderboard-item-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 44 44%22%3E%3Crect fill=%22%238993A4%22 width=%2244%22 height=%2244%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22%3E5%3C/text%3E%3C/svg%3E'">
+              <div class="leaderboard-item-info">
+                <span class="leaderboard-item-name">Taylor Brown</span>
+                <span class="leaderboard-item-detail">2,580 pts</span>
+              </div>
+              <span class="leaderboard-item-score">2,580</span>
+            </div>
+            <div class="leaderboard-item reveal">
+              <span class="leaderboard-rank">6</span>
+              <img src="assets/avatars/user6.jpg" alt="Morgan" class="leaderboard-item-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 44 44%22%3E%3Crect fill=%22%238993A4%22 width=%2244%22 height=%2244%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2214%22%3E6%3C/text%3E%3C/svg%3E'">
+              <div class="leaderboard-item-info">
+                <span class="leaderboard-item-name">Morgan Davis</span>
+                <span class="leaderboard-item-detail">2,340 pts</span>
+              </div>
+              <span class="leaderboard-item-score">2,340</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/leaderboard.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

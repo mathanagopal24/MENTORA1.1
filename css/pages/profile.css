@@ -1,0 +1,177 @@
+/* Profile — Student details, CGPA, Skills, Edit UI */
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.profile-avatar-wrap {
+  position: relative;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-xl);
+  object-fit: cover;
+  border: 4px solid var(--bg-glass-border);
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--duration-fast), box-shadow var(--duration-fast);
+}
+
+.profile-avatar-edit:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 16px var(--color-primary-glow);
+}
+
+.profile-info h1 {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2);
+}
+
+.profile-meta {
+  color: var(--text-secondary);
+  font-size: var(--text-base);
+  margin-bottom: var(--space-4);
+}
+
+.profile-cgpa {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  background: var(--gradient-hero);
+  border: 1px solid var(--color-primary-subtle);
+  border-radius: var(--radius-md);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* Two column layout */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+}
+
+@media (max-width: 1024px) {
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profile-section-title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+  color: var(--text-primary);
+}
+
+/* Skills tags */
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.skill-tag {
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: transform var(--duration-fast), box-shadow var(--duration-fast);
+}
+
+.skill-tag:hover {
+  transform: scale(1.03);
+  box-shadow: 0 2px 8px var(--color-primary-glow);
+}
+
+.skill-tag.editable {
+  cursor: pointer;
+  position: relative;
+  padding-right: var(--space-8);
+}
+
+.skill-tag-remove {
+  position: absolute;
+  right: var(--space-2);
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.7;
+  font-size: 0.875rem;
+}
+
+.skill-tag-remove:hover {
+  opacity: 1;
+}
+
+/* Editable field */
+.profile-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--bg-glass-border);
+}
+
+.profile-field:last-child {
+  border-bottom: none;
+}
+
+.profile-field-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.profile-field-value {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.profile-field-value input {
+  text-align: right;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: var(--space-1) var(--space-2);
+  background: transparent;
+  transition: border-color var(--duration-fast), background var(--duration-fast);
+}
+
+.profile-field-value input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: var(--color-primary-subtle);
+}
+
+.profile-edit-btn {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.profile-edit-btn:hover {
+  text-decoration: underline;
+}

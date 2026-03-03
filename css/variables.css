@@ -1,0 +1,141 @@
+/* ============================================
+   MENTORA — Design Tokens & Theme Variables
+   Premium SaaS · Apple-level minimalism
+   ============================================ */
+
+:root {
+  /* Primary palette */
+  --color-primary: #7790ed;
+  --color-primary-light: #7790ed;
+  --color-primary-dark: #5A73C4;
+  --color-primary-glow: rgba(122, 147, 230, 0.4);
+  --color-primary-subtle: rgba(122, 147, 230, 0.12);
+
+  /* Neutrals */
+  --color-white: #FFFFFF;
+  --color-gray-50: #FAFBFC;
+  --color-gray-100: #F4F5F7;
+  --color-gray-200: #EBECF0;
+  --color-gray-300: #DFE1E6;
+  --color-gray-400: #C1C7D0;
+  --color-gray-500: #8993A4;
+  --color-gray-600: #6B778C;
+  --color-gray-700: #505F79;
+  --color-gray-800: #344563;
+  --color-gray-900: #172B4D;
+  --color-black: #091E42;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #7A93E6 0%, #9AAEED 50%, #B8C8F4 100%);
+  --gradient-subtle: linear-gradient(180deg, rgba(122, 147, 230, 0.06) 0%, transparent 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(122, 147, 230, 0.08) 0%, rgba(184, 200, 244, 0.04) 100%);
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.7) 100%);
+  --gradient-card: linear-gradient(145deg, #ffffff 0%, #f8f9fc 100%);
+
+  /* Backgrounds */
+  --bg-base: #F8F9FC;
+  --bg-elevated: #FFFFFF;
+  --bg-overlay: rgba(255, 255, 255, 0.85);
+  --bg-glass: rgba(255, 255, 255, 0.72);
+  --bg-glass-border: rgba(255, 255, 255, 0.5);
+
+  /* Text */
+  --text-primary: #172B4D;
+  --text-secondary: #505F79;
+  --text-tertiary: #6B778C;
+  --text-muted: #8993A4;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(9, 30, 66, 0.04);
+  --shadow-sm: 0 2px 8px rgba(9, 30, 66, 0.06), 0 0 1px rgba(9, 30, 66, 0.08);
+  --shadow-md: 0 4px 16px rgba(9, 30, 66, 0.08), 0 0 1px rgba(9, 30, 66, 0.1);
+  --shadow-lg: 0 8px 32px rgba(9, 30, 66, 0.1), 0 0 1px rgba(9, 30, 66, 0.12);
+  --shadow-xl: 0 16px 48px rgba(9, 30, 66, 0.12);
+  --shadow-glow: 0 0 40px var(--color-primary-glow);
+  --shadow-neu: 6px 6px 12px #e8eaed, -6px -6px 12px #ffffff;
+  --shadow-neu-inset: inset 4px 4px 8px #e8eaed, inset -4px -4px 8px #ffffff;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Layout */
+  --sidebar-width-collapsed: 72px;
+  --sidebar-width-expanded: 260px;
+  --sidebar-bg: linear-gradient(180deg, #ffffff 0%, #f6f8fc 100%);
+  --sidebar-border: rgba(9, 30, 66, 0.08);
+  --sidebar-shadow: 4px 0 24px rgba(9, 30, 66, 0.06);
+  --navbar-bg: rgba(255, 255, 255, 0.88);
+  --navbar-border: rgba(9, 30, 66, 0.08);
+  --navbar-height: 64px;
+  --content-max-width: 1280px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-sans: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --color-primary-glow: rgba(122, 147, 230, 0.35);
+  --color-primary-subtle: rgba(122, 147, 230, 0.15);
+
+  --gradient-glass: linear-gradient(135deg, rgba(30, 35, 50, 0.85) 0%, rgba(25, 30, 45, 0.75) 100%);
+  --gradient-card: linear-gradient(145deg, #252b3b 0%, #1e2330 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(122, 147, 230, 0.12) 0%, rgba(122, 147, 230, 0.04) 100%);
+
+  --bg-base: #0f1219;
+  --bg-elevated: #161b26;
+  --bg-overlay: rgba(22, 27, 38, 0.9);
+  --bg-glass: rgba(22, 27, 38, 0.72);
+  --bg-glass-border: rgba(255, 255, 255, 0.08);
+
+  --text-primary: #f0f2f5;
+  --text-secondary: #b8bcc8;
+  --text-tertiary: #8a8f9e;
+  --text-muted: #6b7080;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35), 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.45);
+  --shadow-neu: 6px 6px 12px #0a0d12, -6px -6px 12px #1a202c;
+  --shadow-neu-inset: inset 4px 4px 8px #0a0d12, inset -4px -4px 8px #1a202c;
+  --sidebar-bg: linear-gradient(180deg, #1a1f2e 0%, #141822 100%);
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+  --sidebar-shadow: 4px 0 32px rgba(0, 0, 0, 0.35);
+  --navbar-bg: rgba(22, 27, 38, 0.92);
+  --navbar-border: rgba(255, 255, 255, 0.06);
+}

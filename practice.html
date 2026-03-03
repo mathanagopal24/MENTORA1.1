@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/practice.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title">Practice</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner">
+          <div class="practice-header reveal">
+            <h1>Practice problems</h1>
+            <p>Solve coding challenges and level up.</p>
+          </div>
+
+          <div class="practice-toolbar reveal">
+            <div class="practice-filter">
+              <button type="button" class="practice-filter-btn active">All</button>
+              <button type="button" class="practice-filter-btn">Arrays</button>
+              <button type="button" class="practice-filter-btn">Strings</button>
+              <button type="button" class="practice-filter-btn">Trees</button>
+              <button type="button" class="practice-filter-btn">Graphs</button>
+            </div>
+            <div class="practice-search">
+              <input type="search" class="form-input" placeholder="Search problems..." aria-label="Search">
+            </div>
+          </div>
+
+          <ul class="practice-list stagger-children">
+            <li>
+              <a href="playground.html" class="practice-item reveal">
+                <div class="practice-item-status solved">✓</div>
+                <div class="practice-item-content">
+                  <div class="practice-item-title">Two Sum</div>
+                  <div class="practice-item-meta">Arrays · Easy</div>
+                </div>
+                <span class="practice-item-difficulty badge badge-success">Solved</span>
+                <span class="practice-item-arrow">→</span>
+              </a>
+            </li>
+            <li>
+              <a href="playground.html" class="practice-item reveal">
+                <div class="practice-item-status solved">✓</div>
+                <div class="practice-item-content">
+                  <div class="practice-item-title">Valid Parentheses</div>
+                  <div class="practice-item-meta">Stack · Easy</div>
+                </div>
+                <span class="practice-item-difficulty badge badge-success">Solved</span>
+                <span class="practice-item-arrow">→</span>
+              </a>
+            </li>
+            <li>
+              <a href="playground.html" class="practice-item reveal">
+                <div class="practice-item-status pending">○</div>
+                <div class="practice-item-content">
+                  <div class="practice-item-title">Merge Two Sorted Lists</div>
+                  <div class="practice-item-meta">Linked List · Easy</div>
+                </div>
+                <span class="practice-item-difficulty badge badge-primary">Pending</span>
+                <span class="practice-item-arrow">→</span>
+              </a>
+            </li>
+            <li>
+              <a href="playground.html" class="practice-item reveal">
+                <div class="practice-item-status pending">○</div>
+                <div class="practice-item-content">
+                  <div class="practice-item-title">Binary Tree Inorder Traversal</div>
+                  <div class="practice-item-meta">Tree · Medium</div>
+                </div>
+                <span class="practice-item-difficulty badge badge-warning">Medium</span>
+                <span class="practice-item-arrow">→</span>
+              </a>
+            </li>
+            <li>
+              <a href="playground.html" class="practice-item reveal">
+                <div class="practice-item-status pending">○</div>
+                <div class="practice-item-content">
+                  <div class="practice-item-title">Course Schedule</div>
+                  <div class="practice-item-meta">Graph · Medium</div>
+                </div>
+                <span class="practice-item-difficulty badge badge-warning">Medium</span>
+                <span class="practice-item-arrow">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/practice.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

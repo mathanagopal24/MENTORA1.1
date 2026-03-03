@@ -1,0 +1,46 @@
+/* ============================================
+   MENTORA — Dark Mode · Theme Switch
+   ============================================ */
+
+/* Theme is applied via [data-theme="dark"] in variables.css */
+/* This file holds dark-mode-specific overrides and the switch UI */
+
+.theme-toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.theme-toggle-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+/* Smooth transition for entire document when theme changes */
+html {
+  transition: background-color var(--duration-slow) var(--ease-in-out);
+}
+
+/* Dark mode specific card glow */
+[data-theme="dark"] .card:hover {
+  box-shadow: var(--shadow-lg), 0 0 0 1px var(--color-primary-subtle), 0 0 30px -10px var(--color-primary-glow);
+}
+
+/* Dark mode primary button glow */
+[data-theme="dark"] .btn-primary:hover {
+  box-shadow: 0 4px 24px var(--color-primary-glow), 0 0 0 1px rgba(122, 147, 230, 0.3);
+}
+
+/* Sidebar in dark */
+[data-theme="dark"] .sidebar {
+  border-right-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .navbar {
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Active nav item glow in dark */
+[data-theme="dark"] .sidebar-nav-item.active::before {
+  box-shadow: 0 0 16px var(--color-primary-glow);
+}

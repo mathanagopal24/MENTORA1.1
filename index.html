@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — MENTORA</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/dashboard.css">
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo"></div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item active">📊 Dashboard</a>
+        <a href="profile.html" class="sidebar-nav-item">👤 Profile</a>
+        <a href="courses.html" class="sidebar-nav-item">📚 Courses</a>
+        <a href="leaderboard.html" class="sidebar-nav-item">🏆 Leaderboard</a>
+        <a href="practice.html" class="sidebar-nav-item">✏️ Practice</a>
+        <a href="battleground.html" class="sidebar-nav-item">⚔️ Battleground</a>
+        <a href="playground.html" class="sidebar-nav-item">🛠️ Playground</a>
+        <a href="settings.html" class="sidebar-nav-item">⚙️ Settings</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Navbar -->
+      <header class="navbar">
+        <div class="navbar-left">
+          <h1 class="navbar-title">Dashboard</h1>
+        </div>
+
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode">
+              <span class="toggle-knob"></span>
+            </button>
+          </div>
+
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar"
+            onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <div class="page-content">
+        <div class="content-inner">
+
+          <!-- Hero -->
+          <section class="dashboard-hero reveal">
+            <h2 class="dashboard-greeting">Welcome back, Alex</h2>
+            <p class="dashboard-subtitle">
+              Your learning overview — stay on track and keep your streak alive.
+            </p>
+          </section>
+
+          <!-- Dashboard Grid -->
+          <div class="dashboard-grid grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="stagger-children">
+
+              <!-- Schedule -->
+              <div class="card card-float reveal">
+                <div class="card-header">
+                  <h3 class="card-title">Today’s Schedule</h3>
+                  <span class="badge badge-primary">Today</span>
+                </div>
+
+                <div class="card-body">
+                  <ul class="schedule-list">
+                    <li class="schedule-item">09:00 — Data Structures (45 min)</li>
+                    <li class="schedule-item">11:00 — Algorithms (1 hr)</li>
+                    <li class="schedule-item">14:00 — Practice (30 min)</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Performance -->
+              <div class="card reveal">
+                <div class="card-header">
+                  <h3 class="card-title">Performance</h3>
+                  <span class="badge badge-success">+12%</span>
+                </div>
+
+                <div class="card-body">
+                  <div class="chart-container" id="performance-chart">
+                    <!-- SVG Chart -->
+                    <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+                      <path d="M0 80 Q50 70 100 65 T200 50 T300 35 T400 20"
+                        fill="none" stroke="var(--color-primary)" stroke-width="2"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="stagger-children">
+
+              <!-- Streak -->
+              <div class="card streak-card reveal">
+                🔥 <strong>12 Day Streak</strong>
+              </div>
+
+              <!-- Progress -->
+              <div class="card reveal">
+                <div class="card-header">
+                  <h3 class="card-title">Progress Overview</h3>
+                </div>
+
+                <div class="card-body">
+                  Data Structures — 75% <br>
+                  Algorithms — 60% <br>
+                  System Design — 30%
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

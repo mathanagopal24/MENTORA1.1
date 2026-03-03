@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playground — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/playground.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title">Playground</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner">
+          <div class="playground-layout">
+            <div class="playground-toolbar reveal">
+              <select class="playground-lang-select" id="lang-select" aria-label="Language">
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="cpp">C++</option>
+              </select>
+              <button type="button" class="playground-run-btn" id="run-btn">
+                <span>▶</span> Run
+              </button>
+            </div>
+
+            <div class="playground-editor-wrap reveal">
+              <div class="playground-editor-header">main.js</div>
+              <textarea class="playground-editor" id="playground-editor" spellcheck="false">// Write your code here
+function twoSum(nums, target) {
+  const map = new Map();
+  for (let i = 0; i < nums.length; i++) {
+    const complement = target - nums[i];
+    if (map.has(complement)) {
+      return [map.get(complement), i];
+    }
+    map.set(nums[i], i);
+  }
+  return [];
+}
+
+console.log(twoSum([2, 7, 11, 15], 9)); // [0, 1]
+</textarea>
+            </div>
+
+            <div class="playground-console reveal">
+              <div class="playground-console-header">Output</div>
+              <pre class="playground-console-output" id="console-output">Run your code to see output.</pre>
+            </div>
+
+            <div class="playground-ai-panel reveal">
+              <div class="playground-ai-header">
+                <div class="playground-ai-header-icon">✨</div>
+                <h3>AI Suggestions</h3>
+              </div>
+              <div class="playground-ai-content">
+                <div class="playground-ai-suggestion">
+                  <strong>Tip:</strong> Use a hash map to store seen values for O(n) time complexity.
+                </div>
+                <div class="playground-ai-suggestion">
+                  <strong>Edge case:</strong> Consider duplicate elements and zero.
+                </div>
+                <div class="playground-ai-placeholder">
+                  More suggestions will appear as you code.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/playground.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

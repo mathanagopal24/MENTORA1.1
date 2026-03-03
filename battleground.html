@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Battleground — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/battleground.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title">Battleground</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner battleground-layout">
+          <div class="battleground-header reveal">
+            <div class="battleground-players">
+              <div class="battleground-player active">
+                <img src="assets/avatars/user.jpg" alt="You" class="battleground-player-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 36 36%22%3E%3Crect fill=%22%237A93E6%22 width=%2236%22 height=%2236%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2212%22%3EU%3C/text%3E%3C/svg%3E'">
+                <div>
+                  <div class="battleground-player-name">You</div>
+                  <div class="battleground-player-score" id="player1-score">0 pts</div>
+                </div>
+              </div>
+              <span class="battleground-vs">VS</span>
+              <div class="battleground-player">
+                <img src="assets/avatars/user2.jpg" alt="Opponent" class="battleground-player-avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 36 36%22%3E%3Crect fill=%22%236B778C%22 width=%2236%22 height=%2236%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2212%22%3EO%3C/text%3E%3C/svg%3E'">
+                <div>
+                  <div class="battleground-player-name">Opponent</div>
+                  <div class="battleground-player-score" id="player2-score">0 pts</div>
+                </div>
+              </div>
+            </div>
+            <div class="battleground-timer" id="battleground-timer">
+              <span class="battleground-timer-value" id="timer-display">15:00</span>
+              <span class="battleground-timer-label">Time left</span>
+            </div>
+          </div>
+
+          <div class="battleground-split reveal">
+            <div class="battleground-pane">
+              <div class="battleground-pane-header">Your code</div>
+              <textarea class="battleground-editor" id="player1-editor" placeholder="// Write your solution here...&#10;function solve(input) {&#10;  return input;&#10;}"></textarea>
+              <div class="battleground-output" id="player1-output">Output will appear here.</div>
+            </div>
+            <div class="battleground-pane">
+              <div class="battleground-pane-header">Opponent (hidden until end)</div>
+              <div class="battleground-editor" style="color: var(--text-tertiary);">Code hidden during battle.</div>
+              <div class="battleground-output">—</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/battleground.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

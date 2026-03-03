@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/settings.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title">Settings</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner">
+          <div class="settings-header reveal">
+            <h1>Settings</h1>
+            <p>Manage your account and preferences.</p>
+          </div>
+
+          <div class="settings-sections">
+            <section class="settings-section reveal">
+              <h2 class="settings-section-title">Appearance</h2>
+              <div class="settings-row dark-mode-row">
+                <div class="settings-row-label">
+                  <strong>Dark mode</strong>
+                  <span>Use dark theme across the app</span>
+                </div>
+                <div class="settings-row-control">
+                  <button type="button" class="toggle" id="theme-toggle-settings" aria-label="Toggle dark mode">
+                    <span class="toggle-knob"></span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <section class="settings-section reveal">
+              <h2 class="settings-section-title">Account</h2>
+              <div class="settings-row">
+                <div class="settings-row-label">
+                  <strong>Email</strong>
+                  <span>alex.chen@uni.edu</span>
+                </div>
+                <div class="settings-row-control">
+                  <button type="button" class="btn btn-ghost">Change</button>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-row-label">
+                  <strong>Password</strong>
+                  <span>Last changed 30 days ago</span>
+                </div>
+                <div class="settings-row-control">
+                  <button type="button" class="btn btn-ghost">Change</button>
+                </div>
+              </div>
+              <div class="settings-row">
+                <div class="settings-row-label">
+                  <strong>Notifications</strong>
+                  <span>Reminders and streak alerts</span>
+                </div>
+                <div class="settings-row-control">
+                  <button type="button" class="toggle" aria-label="Notifications">
+                    <span class="toggle-knob"></span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <div class="settings-danger-zone">
+              <section class="settings-section reveal">
+                <h2 class="settings-section-title">Danger zone</h2>
+                <div class="settings-row">
+                  <div class="settings-row-label">
+                    <strong>Delete account</strong>
+                    <span>Permanently remove your account and data</span>
+                  </div>
+                  <div class="settings-row-control">
+                    <button type="button" class="settings-danger-btn">Delete account</button>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/settings.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

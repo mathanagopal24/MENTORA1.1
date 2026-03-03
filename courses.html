@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses — MENTORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+  <link rel="stylesheet" href="css/pages/courses.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">M</div>
+        <span class="sidebar-title">MENTORA</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="index.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">📊</span><span class="sidebar-nav-label">Dashboard</span></a>
+        <a href="profile.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">👤</span><span class="sidebar-nav-label">Profile</span></a>
+        <a href="courses.html" class="sidebar-nav-item active"><span class="sidebar-nav-icon">📚</span><span class="sidebar-nav-label">Courses</span></a>
+        <a href="leaderboard.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🏆</span><span class="sidebar-nav-label">Leaderboard</span></a>
+        <a href="practice.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">✏️</span><span class="sidebar-nav-label">Practice</span></a>
+        <a href="battleground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚔️</span><span class="sidebar-nav-label">Battleground</span></a>
+        <a href="playground.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">🛠️</span><span class="sidebar-nav-label">Playground</span></a>
+        <a href="settings.html" class="sidebar-nav-item"><span class="sidebar-nav-icon">⚙️</span><span class="sidebar-nav-label">Settings</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="navbar">
+        <div class="navbar-left"><h1 class="navbar-title" id="courses-nav-title">Courses</h1></div>
+        <div class="navbar-right">
+          <div class="theme-toggle-wrapper">
+            <span class="theme-toggle-label">Dark</span>
+            <button type="button" class="toggle" id="theme-toggle" aria-label="Toggle dark mode"><span class="toggle-knob"></span></button>
+          </div>
+          <img src="assets/avatars/user.jpg" alt="You" class="avatar" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect fill=%22%237A93E6%22 width=%2240%22 height=%2240%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22white%22 font-size=%2216%22%3EU%3C/text%3E%3C/svg%3E'">
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="content-inner">
+          <!-- View 1: Category selection (Java, Python, C++, etc.) -->
+          <section id="courses-categories" class="courses-categories">
+            <div class="courses-header reveal">
+              <h1>Choose a course track</h1>
+              <p>Select a language or topic to see available courses.</p>
+            </div>
+            <div class="courses-category-grid">
+              <button type="button" class="course-category-card reveal" data-category="java">
+                <span class="course-category-icon">☕</span>
+                <span class="course-category-name">Java</span>
+                <span class="course-category-desc">Core &amp; enterprise</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="python">
+                <span class="course-category-icon">🐍</span>
+                <span class="course-category-name">Python</span>
+                <span class="course-category-desc">Scripting, data &amp; ML</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="cpp">
+                <span class="course-category-icon">⚡</span>
+                <span class="course-category-name">C++</span>
+                <span class="course-category-desc">Systems &amp; performance</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="javascript">
+                <span class="course-category-icon">🟨</span>
+                <span class="course-category-name">JavaScript</span>
+                <span class="course-category-desc">Frontend &amp; Node.js</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="dsa">
+                <span class="course-category-icon">📐</span>
+                <span class="course-category-name">Data Structures &amp; Algorithms</span>
+                <span class="course-category-desc">DSA &amp; problem solving</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="web">
+                <span class="course-category-icon">🌐</span>
+                <span class="course-category-name">Web Development</span>
+                <span class="course-category-desc">Full-stack &amp; APIs</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="database">
+                <span class="course-category-icon">🗄️</span>
+                <span class="course-category-name">Database</span>
+                <span class="course-category-desc">SQL, NoSQL &amp; design</span>
+              </button>
+              <button type="button" class="course-category-card reveal" data-category="ml">
+                <span class="course-category-icon">🤖</span>
+                <span class="course-category-name">Machine Learning</span>
+                <span class="course-category-desc">ML &amp; deep learning</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- View 2: Courses in selected category (with Back button) -->
+          <section id="courses-category-detail" class="courses-category-detail" hidden>
+            <div class="courses-detail-header">
+              <button type="button" class="btn btn-back" id="courses-back-btn" aria-label="Back to categories">
+                <span class="btn-back-arrow">←</span> Back to categories
+              </button>
+              <h2 class="courses-detail-title" id="courses-detail-title">Java courses</h2>
+              <p class="courses-detail-desc" id="courses-detail-desc">Pick a course to start.</p>
+            </div>
+            <ul class="courses-list" id="courses-list"></ul>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/darkmode.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/pages/courses.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
